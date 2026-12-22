@@ -57,7 +57,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:0 20px 30px}
 </head>
 <body>
 <header>
-  <h1>ER1PL – Contest Certificates &amp; DXCC Awards</h1>
+  <h1>ER1PL – Contest Certificates, DXCC, POTA &amp; WWFF Awards</h1>
   <p class="sub">Lilian Putină · Boghiceni, Republic of Moldova · KN46dw · CQ Zone 16</p>
   <div class="links">
     <a href="https://www.qrz.com/db/ER1PL" target="_blank" rel="noopener">QRZ.com page</a>
@@ -66,6 +66,8 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:0 20px 30px}
   <div class="stats">
     <div class="stat"><b id="sTotal">0</b><span>contest certificates</span></div>
     <div class="stat"><b id="sDxcc">0</b><span>DXCC awards</span></div>
+    <div class="stat"><b id="sPota">0</b><span>POTA awards</span></div>
+    <div class="stat"><b id="sWwff">0</b><span>WWFF awards</span></div>
     <div class="stat"><b id="sFirst">0</b><span>1st place in Moldova</span></div>
     <div class="stat"><b id="sYears">0</b><span>contest years</span></div>
   </div>
@@ -143,32 +145,74 @@ const D = [
   {y:2025,t:"S.M. El Rey de España Contest – SSB",c:"Participation",r:"Certificate of participation",id:"1Kf-h3a2V9QJPCTUr_PKto8pt6r89848Z"},
   // 2024
   {y:2024,t:"CQ World Wide DX Contest – SSB",c:"Single Op Low Power All Bands",r:"2nd place Moldova · 21,266 pts",id:"15zLolkWyJcAZILz_tcVBU3k8faayWMDn"},
-  {y:2024,t:"LZ DX HF Contest",c:"SOAB SSB Low Power",r:"101st place",id:"1a7dz5lkytId2-UcNhyu6_v7TdfzXVmrP"}
+  {y:2024,t:"LZ DX HF Contest",c:"SOAB SSB Low Power",r:"101st place",id:"1a7dz5lkytId2-UcNhyu6_v7TdfzXVmrP"},
+  // POTA
+  {y:2026,cat:"pota",t:"POTA Hunter 700 – Wiggin's Acalypha",c:"Parks on the Air",r:"700 unique parks · August 26, 2026",id:"1XNzJEQ35a7UutQwtAlARV3B8j9AajpHC"},
+  {y:2026,cat:"pota",t:"POTA Park to Park 25",c:"Parks on the Air",r:"Park-to-park QSOs with 25 parks · August 10, 2026",id:"1tb-gxewMhKchDMWiqgnLNr9Zy6eM3eil"},
+  {y:2026,cat:"pota",t:"POTA Hunter 600 – Texas Wild Rice",c:"Parks on the Air",r:"600 unique parks · August 2, 2026",id:"1KJwbDqaG3O1n_m0r6drrwINgv2cPm_yN"},
+  {y:2026,cat:"pota",t:"POTA Hunter 500 – Howell's Spectacular Thelypody",c:"Parks on the Air",r:"500 unique parks · April 20, 2026",id:"1zFl89v1fZsCNbicHm7QpgXFwY-9sWE8Z"},
+  {y:2026,cat:"pota",t:"POTA Hunter 400 – Stenogyne Kanehoana",c:"Parks on the Air",r:"400 unique parks · February 8, 2026",id:"1Hlg0YdxueUPeT0oKgNaLLrW3dPEJQSkF"},
+  {y:2025,cat:"pota",t:"POTA Hunter 300 – Ouachita Mountain Goldenrod",c:"Parks on the Air",r:"300 unique parks · November 1, 2025",id:"1r8-Q9cYqSD2wlrIdaKSzZM9MjqEO5tiO"},
+  {y:2025,cat:"pota",t:"POTA Hunter 200 – Enrubio",c:"Parks on the Air",r:"200 unique parks · August 18, 2025",id:"1LZ60EHK3PlbGvauFJszqxTLnM5ufKk3G"},
+  {y:2025,cat:"pota",t:"POTA Hunter 100 – Arizona Agave",c:"Parks on the Air",r:"100 unique parks · April 29, 2025",id:"1QNbUfnBLp_rAbNSIO93lwTE-j2NRZ4LL"},
+  {y:2025,cat:"pota",t:"POTA Sapphire Hunter",c:"Parks on the Air",r:"75 unique parks · April 27, 2025",id:"1U2DhqS4tsxz5XCBZxXTdW-LUYfysxdL8"},
+  {y:2025,cat:"pota",t:"POTA Diamond Hunter",c:"Parks on the Air",r:"50 unique parks · April 27, 2025",id:"1bTU8GfzbRyjcZYf-eiwQVZFhduvEbxT0"},
+  {y:2025,cat:"pota",t:"POTA Platinum Hunter",c:"Parks on the Air",r:"40 unique parks · April 27, 2025",id:"1WG6CLGZ9rAo6FeF4iU73rUtgKIHaKD6a"},
+  {y:2025,cat:"pota",t:"POTA Gold Hunter",c:"Parks on the Air",r:"30 unique parks · April 27, 2025",id:"1Z5rpdJXJMkQlo5PskPyRQN9XANNjUKvT"},
+  {y:2025,cat:"pota",t:"POTA Silver Hunter",c:"Parks on the Air",r:"20 unique parks · April 27, 2025",id:"1kIytfL0tZ1YL9A_eLbhTIBSLTdTopfET"},
+  {y:2025,cat:"pota",t:"POTA Bronze Hunter",c:"Parks on the Air",r:"10 unique parks · April 27, 2025",id:"1MCOWxy21NgHpw1cKSxrL4FZPmXp8droY"},
+  {y:2025,cat:"pota",t:"POTA DX Hunter 20",c:"Parks on the Air",r:"20 DX entities · April 27, 2025",id:"1UYba5V_43P4LwqyF6WZIi6fyOta-OcDh"},
+  {y:2026,cat:"pota",t:"POTA New Year's Hunter 2026",c:"Parks on the Air",r:"First week of 2026",id:"1OIj2JCe_0DxGgjbWpDRpJlO5n3a9kmSX"},
+  {y:2026,cat:"pota",t:"POTA Summer 2026 Hunter",c:"Support Your Parks Weekend",r:"July 18–19, 2026",id:"1yN_I1S7wUjHsK6GER_rO8J_JDAqlE564"},
+  {y:2026,cat:"pota",t:"POTA Spring 2026 Hunter",c:"Support Your Parks Weekend",r:"April 18–19, 2026",id:"1yf6ekxQALUGNC5DWGpe0FYnqP5P8ZKtL"},
+  {y:2026,cat:"pota",t:"POTA Winter 2026 Hunter",c:"Support Your Parks Weekend",r:"January 17–18, 2026",id:"1xAKSR93XOTrXTfx3Z0FiaTsEGD9xMKX3"},
+  {y:2025,cat:"pota",t:"POTA Summer 2025 Hunter",c:"Support Your Parks Weekend",r:"July 19–20, 2025",id:"1I0vWxpYc1SefIU7XHBSlQDHPPECc_996"},
+  {y:2025,cat:"pota",t:"POTA Spring 2025 Hunter",c:"Support Your Parks Weekend",r:"April 19–20, 2025",id:"1GIxf45jxz2_CF8Q4QYudGX3ySVMG543A"},
+  {y:2025,cat:"pota",t:"POTA Winter 2025 Hunter",c:"Support Your Parks Weekend",r:"January 18–19, 2025",id:"17NoAxgxOwXhUCwtQVPWQucfkH_KRZ4b7"},
+  {y:2024,cat:"pota",t:"POTA Autumn 2024 Hunter",c:"Support Your Parks Weekend",r:"October 19–20, 2024",id:"1BsnifbnJljG_5WyDJhc200hJenmAv4LV"},
+  // WWFF
+  {y:2026,cat:"wwff",t:"WWFF Hunter 88",c:"World Wide Flora &amp; Fauna",r:"88 references · No. 1607 · May 12, 2026",id:"1UFPM3XhUFgX20csC265aOWrTknpe4xej"},
+  {y:2025,cat:"wwff",t:"WWFF Hunter 44",c:"World Wide Flora &amp; Fauna",r:"44 references · No. 1948 · October 4, 2025",id:"1fom9o8jlWS1e4NlbI8hBE7_FM0t8ceHn"},
+  {y:2025,cat:"wwff",t:"WWFF Hunter 10",c:"World Wide Flora &amp; Fauna",r:"10 references · No. 1906 · May 26, 2025",id:"1bl8ARXwl0-Uqia6EtwbW37SHD3YSSEEO"},
+  {y:2026,cat:"wwff",t:"DXFF 30",c:"World Wide Flora &amp; Fauna",r:"30 DXCC entities · No. 856 · August 3, 2026",id:"1mc3xvY5gZsHWD2lOBE_BJOwXzYFuL9p0"},
+  {y:2025,cat:"wwff",t:"DXFF 20",c:"World Wide Flora &amp; Fauna",r:"20 DXCC entities · No. 982 · November 30, 2025",id:"1VJJW7t-S9RdXhDWK_uZ9lnQsiVrW5Nl_"},
+  {y:2025,cat:"wwff",t:"DXFF 10",c:"World Wide Flora &amp; Fauna",r:"10 DXCC entities · No. 963 · May 2, 2025",id:"1Hdh7HAO_H1A7y9-v_IdFeoItdgV3XD7t"},
+  {y:2025,cat:"wwff",t:"EUCFF Hunter 14",c:"World Wide Flora &amp; Fauna",r:"14 European DXCC · No. 1041 · June 10, 2025",id:"1oEvLiOOh01YSCOUVJqlAYyGv37B0D_8X"},
+  {y:2025,cat:"wwff",t:"EUCFF Hunter 7",c:"World Wide Flora &amp; Fauna",r:"7 European DXCC · No. 950 · May 2, 2025",id:"1glwRzZ3BnIs0JUV05Ymz3NEPSrTHkAp4"},
+  {y:2026,cat:"wwff",t:"DLFF Silver",c:"DL Flora &amp; Fauna (Germany)",r:"No. 3229 · February 26, 2026",id:"1vPpgowfy1LaVTsmlZFr06m5c_jq9Tg-v"},
+  {y:2025,cat:"wwff",t:"DLFF Bronze",c:"DL Flora &amp; Fauna (Germany)",r:"No. 3138 · June 9, 2025",id:"1KhxTUZkzQFyS1Z0yG9thVQuLWgCsxLGe"},
+  {y:2026,cat:"wwff",t:"TAFF Hunter 7",c:"Türkiye Flora &amp; Fauna",r:"7 references · No. 2026-156 · September 6, 2026",id:"10GivyWvcj7aKp-xV7bCx3D7eOAn2vW-l"},
+  {y:2026,cat:"wwff",t:"GxFF Hunter 11",c:"Flora &amp; Fauna UK",r:"11 references · No. 0654 · August 3, 2026",id:"1RdvZ9D-OqFkKVg50xLpszXNYOm2PQyIe"},
+  {y:2026,cat:"wwff",t:"FFF Hunter 5",c:"French Flora Fauna",r:"5 references · No. 1147 · August 3, 2026",id:"1RtEUfIIcrcJYYgIsmi8G-a3TuG3A5u-W"},
+  {y:2026,cat:"wwff",t:"OZFF 5",c:"Danish Flora Fauna",r:"5 OZFF areas · No. 1346 · February 8, 2026",id:"14ntljkyC5c3NL-MOBeJK5oIo1z9Ljz1E"}
 ];
 
 const grid = document.getElementById('grid');
 const filtersEl = document.getElementById('filters');
 const years = [...new Set(D.filter(d => !d.cat).map(d => d.y))].sort((a, b) => b - a);
-const FILTERS = [{k:'all',l:'All'},{k:'dxcc',l:'🌍 DXCC awards'},{k:'first',l:'🥇 1st places'},...years.map(y => ({k:String(y),l:String(y)}))];
+const FILTERS = [{k:'all',l:'All'},{k:'dxcc',l:'🌍 DXCC awards'},{k:'pota',l:'🌳 POTA'},{k:'wwff',l:'🌿 WWFF'},{k:'first',l:'🥇 1st places'},...years.map(y => ({k:String(y),l:String(y)}))];
+const BADGE = {dxcc:'🌍 DXCC',pota:'🌳 POTA',wwff:'🌿 WWFF'};
 let current = 'all';
 
 document.getElementById('sTotal').textContent = D.filter(d => !d.cat).length;
 document.getElementById('sDxcc').textContent = D.filter(d => d.cat === 'dxcc').length;
+document.getElementById('sPota').textContent = D.filter(d => d.cat === 'pota').length;
+document.getElementById('sWwff').textContent = D.filter(d => d.cat === 'wwff').length;
 document.getElementById('sFirst').textContent = D.filter(d => d.f).length;
 document.getElementById('sYears').textContent = years.length;
 
 function thumbUrl(id){ return 'https://drive.google.com/thumbnail?id=' + id + '&sz=w600'; }
 
 function render(){
-  const list = D.filter(d => current === 'all' || (current === 'dxcc' ? d.cat === 'dxcc' : current === 'first' ? d.f : (String(d.y) === current && !d.cat)));
+  const list = D.filter(d => current === 'all' || (BADGE[current] ? d.cat === current : current === 'first' ? d.f : (String(d.y) === current && !d.cat)));
   grid.innerHTML = '';
   list.forEach(d => {
     const card = document.createElement('div');
     card.className = 'card';
     card.tabIndex = 0;
     card.innerHTML =
-      '<div class="thumb">' + (d.f ? '<span class="badge">🥇 #1</span>' : d.cat === 'dxcc' ? '<span class="badge dx">🌍 DXCC</span>' : '') +
-      '<img loading="lazy" alt="' + d.t + ' ' + d.y + ' certificate" src="' + thumbUrl(d.id) + '"></div>' +
+      '<div class="thumb">' + (d.f ? '<span class="badge">🥇 #1</span>' : d.cat ? '<span class="badge dx">' + BADGE[d.cat] + '</span>' : '') +
+      '<img loading="lazy" alt="' + d.t + (d.cat ? '' : ' ' + d.y) + ' certificate" src="' + thumbUrl(d.id) + '"></div>' +
       '<div class="info"><h3>' + d.t + (d.cat ? '' : ' ' + d.y) + '</h3><p>' + d.c + '</p><p class="res">' + d.r + '</p></div>';
     const img = card.querySelector('img');
     img.addEventListener('error', () => {
@@ -198,7 +242,7 @@ FILTERS.forEach(f => {
 const lb = document.getElementById('lb');
 const lbFrame = document.getElementById('lbFrame');
 function openLb(d){
-  document.getElementById('lbTitle').textContent = d.t + (d.cat ? '' : ' ' + d.y);
+  document.getElementById('lbTitle').textContent = d.t.replace(/&amp;/g, '&') + (d.cat ? '' : ' ' + d.y);
   lbFrame.src = 'https://drive.google.com/file/d/' + d.id + '/preview';
   lb.classList.add('open');
 }
