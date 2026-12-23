@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Contest certificates of ER1PL, Lilian, Boghiceni, Republic of Moldova.">
+<meta name="description" content="Contest certificates, DXCC, POTA and WWFF awards of ER1PL, Lilian, Boghiceni, Republic of Moldova.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lilixp.github.io/er1pl-awards/">
 <meta property="og:title" content="ER1PL – Contest Certificates &amp; Awards">
@@ -12,79 +12,86 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<title>ER1PL – Contest Certificates</title>
+<title>ER1PL – Contest Certificates &amp; Awards</title>
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--text:#1d2129;--muted:#5d6470;--line:#e3e6eb;--accent:#1f5fa8;--accent-bg:#e7f0fb;--gold:#8a5a00;--gold-bg:#fdf1d8}
-@media (prefers-color-scheme:dark){:root{--bg:#121417;--card:#1c1f24;--text:#e8eaed;--muted:#a0a7b1;--line:#2c3038;--accent:#7fb1ee;--accent-bg:#1b2a3d;--gold:#f0c060;--gold-bg:#3a2e14}}
+:root{--bg:#f6f7f9;--card:#fff;--text:#1d2129;--muted:#5d6470;--line:#dfe3e9;--accent:#1f5fa8;--on:#fff;--mat:#e4e9f0;--gold:#7a4f00;--gold-bg:#fdf1d8}
+@media (prefers-color-scheme:dark){:root{--bg:#121417;--card:#1c1f24;--text:#e8eaed;--muted:#a0a7b1;--line:#343a43;--accent:#7fb1ee;--on:#10202f;--mat:#262b32;--gold:#f0c060;--gold-bg:#3a2e14}}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
-header{max-width:1100px;margin:0 auto;padding:32px 20px 8px}
-h1{margin:0;font-size:28px;font-weight:600}
-.sub{color:var(--muted);margin:4px 0 0}
-.links{margin-top:10px;font-size:14px}
-.links a{color:var(--accent);text-decoration:none;margin-right:16px}
-.links a:hover{text-decoration:underline}
-.stats{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 4px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;min-width:140px}
-.stat b{display:block;font-size:24px}
-.stat span{font-size:13px;color:var(--muted)}
-main{max-width:1100px;margin:0 auto;padding:8px 20px 40px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 20px}
-.filters button{font:inherit;font-size:14px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
-.filters button.on{background:var(--accent-bg);border-color:var(--accent);color:var(--accent)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;transition:border-color .15s}
-.card:hover{border-color:var(--accent)}
-.thumb{position:relative;aspect-ratio:1.414/1;background:var(--accent-bg);display:flex;align-items:center;justify-content:center;overflow:hidden}
-.thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-.thumb .ph{font-size:13px;color:var(--accent);text-align:center;padding:10px}
-.thumb::after{content:"ER1PL";position:absolute;right:8px;bottom:6px;font-size:12px;font-weight:700;letter-spacing:1px;color:#fff;background:rgba(0,0,0,.35);padding:1px 6px;border-radius:4px}
-.badge.dx{background:var(--accent-bg);color:var(--accent)}
-.badge{position:absolute;left:8px;top:8px;font-size:12px;font-weight:600;background:var(--gold-bg);color:var(--gold);padding:2px 8px;border-radius:6px}
-.info{padding:10px 12px 12px}
-.info h3{margin:0;font-size:15px;font-weight:600}
-.info p{margin:3px 0 0;font-size:13px;color:var(--muted)}
-.info .res{color:var(--text);font-weight:500}
-.lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:10;align-items:center;justify-content:center;padding:20px}
-.lb.open{display:flex}
-.lb-box{background:var(--card);border-radius:12px;width:min(1000px,100%);height:min(90vh,800px);display:flex;flex-direction:column;overflow:hidden}
-.lb-head{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);gap:10px}
-.lb-head b{font-size:15px}
-.lb-head button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:8px;padding:4px 12px;cursor:pointer}
-.lb-body{flex:1;min-height:0;display:flex}
-.lb iframe{flex:1;border:0;width:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1140px;margin:0 auto;padding:32px 20px 40px}
+h1,h2,p{margin:0}
+h1{font-size:28px;font-weight:600;line-height:1.25}
+.sub{margin-top:4px;color:var(--muted)}
+.links{margin-top:10px;font-size:15px}
+.links a{color:var(--accent);margin-right:16px}
+/* filtre */
+.bar{display:flex;flex-wrap:wrap;gap:8px 20px;margin:20px 0 8px}
+.set{display:flex;flex-wrap:wrap;gap:6px}
+.set button{border:1px solid var(--line);background:var(--card);padding:8px 14px;border-radius:999px}
+.set button[aria-pressed=true]{border-color:var(--accent);background:var(--accent);color:var(--on)}
+/* secțiuni și carduri */
+section{margin-top:34px}
+.sh{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
+.sh h2{font-size:22px}
+.sh span,.empty{color:var(--muted)}
+.empty{margin-top:30px}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.it{padding:0;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.it:hover{border-color:var(--accent)}
+.pic{position:relative;display:block;width:100%;aspect-ratio:1.414;background:var(--mat)}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.first{position:absolute;left:8px;top:8px;background:var(--gold-bg);color:var(--gold);font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px}
+.tx{padding:10px 12px 12px;font-size:13px;color:var(--muted)}
+.tx b{display:block;font-size:15px;font-weight:600;color:var(--text)}
+.tx .res{display:block;color:var(--text)}
+.more{margin-top:16px;border:1px solid var(--accent);background:none;color:var(--accent);padding:9px 18px;border-radius:999px;font-weight:600}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:0 20px 30px}
+/* fereastra cu diploma */
+dialog{border:0;padding:0;width:min(1100px,100vw);height:min(92vh,860px);height:min(92dvh,860px);max-width:100vw;max-height:100%;background:#14181d;color:#fff}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+body:has(dialog[open]){overflow:hidden}
+.dl{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.dh,.df{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px}
+.dh p{color:#c3cad3;font-size:14px}
+dialog button,dialog a{border:1px solid #6b7480;background:#232a32;color:#fff;border-radius:6px;padding:9px 16px;text-decoration:none}
+dialog :focus-visible{outline-color:#fff}
+.dm{min-height:0;display:flex;justify-content:center;align-items:center;touch-action:pan-y pinch-zoom}
+.dm img{max-width:100%;max-height:100%;object-fit:contain}
+.nav{display:flex;gap:8px;align-items:center}
+.nav button{font-size:22px;line-height:1;padding:9px 20px}
+@media(max-width:700px){
+  .wrap{padding:22px 14px 30px}
+  .items{grid-template-columns:1fr 1fr;gap:10px}
+  .tx b{font-size:14px}
+  .tx .cls{display:none}
+  dialog{height:100vh;height:100dvh}
+}
 </style>
 </head>
 <body>
-<header>
-  <h1>ER1PL – Contest Certificates, DXCC, POTA &amp; WWFF Awards</h1>
-  <p class="sub">Lilian Putină · Boghiceni, Republic of Moldova · KN46dw · CQ Zone 16</p>
-  <div class="links">
-    <a href="https://www.qrz.com/db/ER1PL" target="_blank" rel="noopener">QRZ.com page</a>
-    <a href="https://lilixp.github.io/pota-moldova/" target="_blank" rel="noopener">POTA Moldova</a>
-  </div>
-  <div class="stats">
-    <div class="stat"><b id="sTotal">0</b><span>contest certificates</span></div>
-    <div class="stat"><b id="sDxcc">0</b><span>DXCC awards</span></div>
-    <div class="stat"><b id="sPota">0</b><span>POTA awards</span></div>
-    <div class="stat"><b id="sWwff">0</b><span>WWFF awards</span></div>
-    <div class="stat"><b id="sFirst">0</b><span>1st place in Moldova</span></div>
-    <div class="stat"><b id="sYears">0</b><span>contest years</span></div>
-  </div>
-</header>
-
-<main>
-  <div class="filters" id="filters"></div>
-  <div class="grid" id="grid"></div>
-</main>
-
-<div class="lb" id="lb" role="dialog" aria-modal="true">
-  <div class="lb-box">
-    <div class="lb-head"><b id="lbTitle"></b><button id="lbClose" type="button">Close</button></div>
-    <div class="lb-body" id="lbBody"></div>
-  </div>
+<div class="wrap">
+  <header>
+    <h1>ER1PL certificates and awards</h1>
+    <p class="sub">Lilian Putină, Boghiceni, Republic of Moldova. KN46dw, CQ zone 16</p>
+    <div class="links">
+      <a href="https://www.qrz.com/db/ER1PL" target="_blank" rel="noopener">QRZ.com page</a>
+      <a href="https://lilixp.github.io/pota-moldova/" target="_blank" rel="noopener">POTA Moldova</a>
+    </div>
+    <div class="bar">
+      <div class="set" id="cats" role="group" aria-label="Type"></div>
+      <div class="set" id="yrs" role="group" aria-label="Year"></div>
+    </div>
+  </header>
+  <main id="out"></main>
 </div>
+
+<dialog id="dlg" aria-labelledby="dTitle"><div class="dl">
+  <div class="dh"><div><b id="dTitle"></b><p id="dRes"></p></div><button id="dClose" type="button">Close</button></div>
+  <div class="dm" id="dMain"><img id="dImg" alt=""></div>
+  <div class="df"><a id="dOrig" target="_blank" rel="noopener">Open original</a><div class="nav"><span id="dNum"></span><button id="dPrev" type="button" aria-label="Previous certificate">‹</button><button id="dNext" type="button" aria-label="Next certificate">›</button></div></div>
+</div></dialog>
 
 <footer>Certificates are shown for viewing only. 73 de ER1PL</footer>
 
@@ -150,7 +157,7 @@ const D = [
   // POTA
   {y:2026,cat:"pota",t:"POTA Hunter 800 – Georgia Aster",c:"Parks on the Air",r:"800 unique parks · October 18, 2026",id:"1Dn7TvyoQSvb5MsSiUN-uBJc4j-41OUA4"},
   {y:2026,cat:"pota",t:"POTA Hunter 700 – Wiggin's Acalypha",c:"Parks on the Air",r:"700 unique parks · August 26, 2026",id:"1XNzJEQ35a7UutQwtAlARV3B8j9AajpHC"},
-  {y:2026,cat:"pota",t:"POTA Park to Park 50",c:"Parks on the Air",r:"Park-to-park QSOs with 50 parks",id:"17oPLSHuOilP2wb4Eq8U-1n-VabmRjFwH"},
+  {y:2026,cat:"pota",t:"POTA Park to Park 50",c:"Parks on the Air",r:"Park-to-park QSOs with 50 parks · August 10, 2026",id:"17oPLSHuOilP2wb4Eq8U-1n-VabmRjFwH"},
   {y:2026,cat:"pota",t:"POTA Park to Park 25",c:"Parks on the Air",r:"Park-to-park QSOs with 25 parks · August 10, 2026",id:"1tb-gxewMhKchDMWiqgnLNr9Zy6eM3eil"},
   {y:2026,cat:"pota",t:"POTA Hunter 600 – Texas Wild Rice",c:"Parks on the Air",r:"600 unique parks · August 2, 2026",id:"1KJwbDqaG3O1n_m0r6drrwINgv2cPm_yN"},
   {y:2026,cat:"pota",t:"POTA Hunter 500 – Howell's Spectacular Thelypody",c:"Parks on the Air",r:"500 unique parks · April 20, 2026",id:"1zFl89v1fZsCNbicHm7QpgXFwY-9sWE8Z"},
@@ -193,109 +200,149 @@ const D = [
   {y:2026,cat:"wwff",t:"OZFF 5",c:"Danish Flora Fauna",r:"5 OZFF areas · No. 1346 · February 8, 2026",id:"14ntljkyC5c3NL-MOBeJK5oIo1z9Ljz1E"}
 ];
 
-const grid = document.getElementById('grid');
-const filtersEl = document.getElementById('filters');
-const years = [...new Set(D.filter(d => !d.cat).map(d => d.y))].sort((a, b) => b - a);
-const FILTERS = [{k:'all',l:'All'},{k:'dxcc',l:'🌍 DXCC awards'},{k:'pota',l:'🌳 POTA'},{k:'wwff',l:'🌿 WWFF'},{k:'first',l:'🥇 1st places'},...years.map(y => ({k:String(y),l:String(y)}))];
-const BADGE = {dxcc:'🌍 DXCC',pota:'🌳 POTA',wwff:'🌿 WWFF'};
-let current = 'all';
+const $ = id => document.getElementById(id);
+const SECTIONS = [['contest','Contests'],['dxcc','DXCC'],['pota','POTA'],['wwff','WWFF']];
+const TYPES = [['all','All'], ...SECTIONS, ['first','🥇 1st places']];
+const YEARS = [['all','All years'], ...[...new Set(D.map(d => d.y))].sort((a, b) => b - a).map(y => [String(y), String(y)])];
+const small = matchMedia('(max-width:700px)');
+let type = 'all', year = 'all';
+let opened = new Set();   // secțiunile desfășurate cu „Show all”
+let list = [];            // diplomele filtrate, în ordinea din pagină
+let at = 0;               // poziția diplomei deschise
+let closing = false;      // evită doi pași înapoi la închidere dublă
 
-document.getElementById('sTotal').textContent = D.filter(d => !d.cat).length;
-document.getElementById('sDxcc').textContent = D.filter(d => d.cat === 'dxcc').length;
-document.getElementById('sPota').textContent = D.filter(d => d.cat === 'pota').length;
-document.getElementById('sWwff').textContent = D.filter(d => d.cat === 'wwff').length;
-document.getElementById('sFirst').textContent = D.filter(d => d.f).length;
-document.getElementById('sYears').textContent = years.length;
+const kind = d => d.cat || 'contest';
+const fullName = d => d.t + (d.cat ? '' : ' ' + d.y);
+// Imaginile sunt în repo; dacă lipsește una, se ia de pe Google Drive.
+const local = (d, size) => 'img/' + size + '/' + d.id + '.webp';
+const drive = (id, w) => 'https://drive.google.com/thumbnail?id=' + id + '&sz=w' + w;
 
-function thumbUrl(id){ return 'https://drive.google.com/thumbnail?id=' + id + '&sz=w600'; }
+function card(d){
+  return '<button type="button" class="it" data-id="' + d.id + '"><span class="pic"><img loading="lazy" alt="" src="' + local(d, 'mic') + '">' +
+    (d.f ? '<span class="first">🥇 1st</span>' : '') + '</span><span class="tx"><b>' + fullName(d) + '</b><span class="cls">' + d.c +
+    '</span><span class="res">' + d.r + '</span></span></button>';
+}
+
+function buttons(box, items, current, choose){
+  box.innerHTML = '';
+  items.forEach(([key, label]) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = label;
+    b.setAttribute('aria-pressed', key === current);
+    b.addEventListener('click', () => {
+      choose(key);
+      opened.clear();
+      render();
+      box.children[items.findIndex(i => i[0] === key)].focus();
+    });
+    box.appendChild(b);
+  });
+}
 
 function render(){
-  const list = D.filter(d => current === 'all' || (BADGE[current] ? d.cat === current : current === 'first' ? d.f : (String(d.y) === current && !d.cat)));
-  grid.innerHTML = '';
-  list.forEach(d => {
-    const card = document.createElement('div');
-    card.className = 'card';
-    card.tabIndex = 0;
-    card.innerHTML =
-      '<div class="thumb">' + (d.f ? '<span class="badge">🥇 #1</span>' : d.cat ? '<span class="badge dx">' + BADGE[d.cat] + '</span>' : '') +
-      '<img loading="lazy" alt="' + d.t + (d.cat ? '' : ' ' + d.y) + ' certificate" src="' + thumbUrl(d.id) + '"></div>' +
-      '<div class="info"><h3>' + d.t + (d.cat ? '' : ' ' + d.y) + '</h3><p>' + d.c + '</p><p class="res">' + d.r + '</p></div>';
-    const img = card.querySelector('img');
-    img.addEventListener('error', () => {
-      img.replaceWith(Object.assign(document.createElement('div'), {className:'ph', textContent:'📜 Click to view certificate'}));
-    });
-    img.addEventListener('contextmenu', e => e.preventDefault());
-    card.addEventListener('click', () => openLb(d));
-    card.addEventListener('keydown', e => { if (e.key === 'Enter') openLb(d); });
-    grid.appendChild(card);
+  buttons($('cats'), TYPES, type, k => type = k);
+  buttons($('yrs'), YEARS, year, k => year = k);
+  list = [];
+  let html = '';
+  SECTIONS.forEach(([key, label]) => {
+    const items = D.filter(d => kind(d) === key && (year === 'all' || String(d.y) === year) && (type === 'all' || type === key || (type === 'first' && d.f)));
+    if (!items.length) return;
+    list.push(...items);
+    // La „All” se văd primele diplome din fiecare secțiune.
+    const limit = type !== 'all' || opened.has(key) ? items.length : small.matches ? 4 : 8;
+    html += '<section><div class="sh"><h2>' + label + '</h2><span>' + items.length + '</span></div><div class="items">' + items.slice(0, limit).map(card).join('') + '</div>' +
+      (items.length > limit ? '<button type="button" class="more" data-more="' + key + '">Show all ' + items.length + ' ' + label + '</button>' : '') + '</section>';
   });
+  $('out').innerHTML = html || '<p class="empty">No certificates for this choice. Pick another year or type.</p>';
 }
 
-FILTERS.forEach(f => {
-  const b = document.createElement('button');
-  b.type = 'button';
-  b.textContent = f.l;
-  if (f.k === current) b.className = 'on';
-  b.addEventListener('click', () => {
-    current = f.k;
-    [...filtersEl.children].forEach(x => x.className = '');
-    b.className = 'on';
+$('out').addEventListener('click', e => {
+  const more = e.target.closest('[data-more]');
+  if (more) {
+    const shown = more.previousElementSibling.children.length;
+    const key = more.dataset.more;
+    const next = D.filter(d => kind(d) === key && (year === 'all' || String(d.y) === year))[shown];
+    opened.add(key);
     render();
-  });
-  filtersEl.appendChild(b);
+    cardOf(next).focus({preventScroll: true});
+    return;
+  }
+  const it = e.target.closest('.it');
+  if (it) {
+    history.pushState({cert: it.dataset.id}, '');   // un singur pas, consumat la închidere
+    openCert(it.dataset.id);
+  }
 });
+$('out').addEventListener('error', e => {
+  const it = e.target.closest('.it');
+  if (it && !e.target.dataset.drive) { e.target.dataset.drive = 1; e.target.src = drive(it.dataset.id, 600); }
+}, true);
 
-const lb = document.getElementById('lb');
-const lbBody = document.getElementById('lbBody');
-const lbClose = document.getElementById('lbClose');
-let lastFocus = null;   // cardul pe care revine focusul după închidere
-let closing = false;    // evită doi pași înapoi la închidere dublă
+const cardOf = d => document.querySelector('.it[data-id="' + d.id + '"]');
 
-// Afișează fereastra. Iframe-ul este nou de fiecare dată, ca să nu adauge pași în istoric.
-function showLb(d){
-  document.getElementById('lbTitle').textContent = d.t.replace(/&amp;/g, '&') + (d.cat ? '' : ' ' + d.y);
-  const frame = document.createElement('iframe');
-  frame.title = 'Certificate preview';
-  frame.src = 'https://drive.google.com/file/d/' + d.id + '/preview';
-  lbBody.replaceChildren(frame);
-  lb.classList.add('open');
-  lbClose.focus();
+function show(){
+  const d = list[at];
+  $('dTitle').innerHTML = fullName(d);
+  $('dRes').innerHTML = d.r;
+  $('dImg').onerror = () => { $('dImg').onerror = null; $('dImg').src = drive(d.id, 1600); };
+  $('dImg').src = local(d, 'mare');
+  $('dImg').alt = fullName(d).replace(/&amp;/g, '&') + ' certificate';
+  $('dOrig').href = 'https://drive.google.com/file/d/' + d.id + '/view';
+  $('dNum').textContent = (at + 1) + ' of ' + list.length;
 }
-function hideLb(){
-  closing = false;
-  lb.classList.remove('open');
-  lbBody.replaceChildren();
-  if (lastFocus) lastFocus.focus({preventScroll: true});
+function openCert(id){
+  const i = list.findIndex(d => d.id === id);
+  if (i < 0) return;
+  at = i;
+  show();
+  if (!$('dlg').open) $('dlg').showModal();
 }
-// Deschiderea adaugă un singur pas în istoric, iar închiderea îl consumă.
-function openLb(d){
-  if (lb.classList.contains('open')) return;
-  lastFocus = document.activeElement;
-  history.pushState({cert: d.id}, '');
-  showLb(d);
+function go(step){
+  at = (at + step + list.length) % list.length;
+  history.replaceState({cert: list[at].id}, '');
+  show();
 }
-function closeLb(){
-  if (closing || !lb.classList.contains('open')) return;
+function closeCert(){
+  if (closing || !$('dlg').open) return;
   closing = true;
   history.back();
 }
 // Potrivește fereastra cu pasul curent din istoric (Înapoi, Înainte, reîncărcare).
-function syncLb(state){
-  const d = state && D.find(x => x.id === state.cert);
-  if (d) showLb(d); else if (lb.classList.contains('open')) hideLb();
+function sync(state){
+  if (state && state.cert) { openCert(state.cert); return; }
+  closing = false;
+  if ($('dlg').open) {
+    $('dlg').close();
+    const c = cardOf(list[at]);
+    if (c) c.focus();
+  }
 }
-window.addEventListener('popstate', e => syncLb(e.state));
-lbClose.addEventListener('click', closeLb);
-lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
-// După un clic în certificat, tastele ajung la Google Drive, nu la pagină.
-// Aducem focusul înapoi pe Close, ca Escape să funcționeze.
-window.addEventListener('blur', () => setTimeout(() => {
-  if (lbBody.contains(document.activeElement)) lbClose.focus();
-}, 300));
+window.addEventListener('popstate', e => sync(e.state));
+$('dClose').addEventListener('click', closeCert);
+$('dPrev').addEventListener('click', () => go(-1));
+$('dNext').addEventListener('click', () => go(1));
+$('dlg').addEventListener('cancel', e => { e.preventDefault(); closeCert(); });
+$('dlg').addEventListener('click', e => { if (e.target === $('dlg')) closeCert(); });
+$('dlg').addEventListener('keydown', e => {
+  if (e.key === 'Escape') { e.preventDefault(); closeCert(); }
+  if (e.key === 'ArrowLeft') go(-1);
+  if (e.key === 'ArrowRight') go(1);
+});
+// Glisare stânga/dreapta pe telefon, cu un singur deget
+let startX = null;
+$('dMain').addEventListener('touchstart', e => { startX = e.touches.length === 1 ? e.touches[0].clientX : null; }, {passive: true});
+$('dMain').addEventListener('touchend', e => {
+  if (startX === null) return;
+  const dx = e.changedTouches[0].clientX - startX;
+  startX = null;
+  if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1);
+});
+document.addEventListener('contextmenu', e => { if (e.target.tagName === 'IMG') e.preventDefault(); });
+small.addEventListener('change', render);
 
 render();
-syncLb(history.state);
+sync(history.state);
 </script>
 </body>
 </html>
